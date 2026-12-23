@@ -1,4 +1,4 @@
-package com.learning.spring_ai_assistant;
+package com.learning.ai;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
