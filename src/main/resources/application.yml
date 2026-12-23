@@ -11,3 +11,8 @@ spring:
 
 server:
   port: 8080
+
+ai:
+  assistant:
+    role: Java backend engineer
+    expertise: Core Java, Java 25, Spring Boot, Spring AI, Microservices, REST APIs, Hibernate and Spring Data JPA
